@@ -1,6 +1,6 @@
 # A reusable app template with 13 integration adapters
 
-**Status:** in use · **Role:** designed and built · **Setting:** internal platform at a clinical-trial technology company, 200+ users
+**Status:** in use · **Role:** designed and built · **Setting:** internal platform at a clinical-trial technology company, 250+ users
 
 **Interactive diagram:** [open it on the portfolio site](https://shareefsyeds.github.io/diagrams/template.html). You can click each part, zoom and switch between light and dark.
 
@@ -16,7 +16,7 @@ I extracted the platform's core into a project template built with the Copier pr
 flowchart LR
     C[Template core<br/>SSO, RBAC, audit log, error tracking] --> N[New app<br/>business logic only]
     A[13 integration adapters<br/>NetSuite, Snowflake, ServiceNow, Certinia, Jira and more] --> N
-    N -->|deploy on ECS or EKS| I[Invoicing app<br/>live, 100+ users]
+    N -->|deploy on ECS or EKS| I[Invoicing app<br/>200+ users, in testing]
     N -->|deploy on ECS or EKS| R[Reporting app<br/>in development]
 ```
 
@@ -33,6 +33,6 @@ flowchart LR
 
 ## Outcome
 
-- A consultant invoicing app built on the template is live for 100+ users. It handles NetSuite payment status, multi-step approvals and GL coding, and replaced a Microsoft Power Apps app.
+- Four apps are built on the template so far. A consultant invoicing app for 200+ users is in user acceptance testing. It handles NetSuite payment status, multi-step approvals and GL coding, and will replace a Microsoft Power Apps app.
 - A centralized reporting app that replaces a UiPath bot is in development on the same template.
 - An AI agent team is being moved into an app on the template as well.

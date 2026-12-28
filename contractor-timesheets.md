@@ -1,6 +1,6 @@
 # Contractor timesheets with real-time Snowflake sync
 
-**Status:** live · **Role:** built with two colleagues · **Setting:** warehouse contractors in the UK and Austria, about 30 users
+**Status:** live · **Role:** built with two colleagues · **Setting:** warehouse contractors in the UK and Austria, 50+ users
 
 **Interactive diagram:** [open it on the portfolio site](https://shareefsyeds.github.io/diagrams/timesheets.html). You can click each part, zoom and switch between light and dark.
 
@@ -24,5 +24,5 @@ flowchart LR
 
 ## Outcome
 
-- Live for about 30 contractors and managers in the UK and Austria
+- In production for 50+ users in the UK and Austria
 - The weekly batch is gone, and finance sees hours as soon as they are approved
